@@ -1,5 +1,6 @@
-a=10
-b=20
-a,b=b,a
-print("a: ",a)
-print("b: ",b)
+if True:
+    n=int(input("Enter the num:"))
+    n=int(n)
+    def factorial_of_number():
+        return (n*factorial(n-1))
+    y=factorial_of_number()
